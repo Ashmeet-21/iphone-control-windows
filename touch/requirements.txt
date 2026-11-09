@@ -1,0 +1,6 @@
+# Direct runtime dependencies used by bridge.py. Keep pymobiledevice3 pinned because
+# the bridge adapts its Bonjour and media internals for multi-adapter Windows networks.
+pymobiledevice3==11.50.0
+av==19.0.2
+ifaddr==0.2.0
+Pillow==13.0.0

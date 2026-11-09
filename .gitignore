@@ -1,0 +1,8 @@
+# build output and logs
+app/*.exe
+*.log
+*.err
+# Python
+touch/venv/
+__pycache__/
+*.pyc
